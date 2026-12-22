@@ -30,3 +30,6 @@ dist-ssr
 
 *.firestore.rules
 
+# Capturas do Playwright: gravam o que foi digitado nas telas, inclusive senhas
+.playwright-mcp/
+
